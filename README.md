@@ -1,5 +1,7 @@
 # Templatka Hat'ów ChainBus
 
+**Documentation and blog: [moducard.org](https://moducard.org)**
+
 
 ## Sekcja 0: Jak szybko, dobrze i tanio zrobić hata z dokumentacją
 
